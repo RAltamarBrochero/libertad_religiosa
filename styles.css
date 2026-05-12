@@ -1,0 +1,42 @@
+
+.pdf-container {
+    width: 95%; /* Aumenta el ancho del contenedor al 95% */
+    height: 90vh; /* Ajusta la altura del contenedor al 90% de la ventana */
+    overflow-y: auto; /* Habilitar scroll vertical */
+    border: 1px solid #8F00FF;
+    margin-bottom: 20px;  /* Espaciado entre el PDF y los botones */
+    display: flex;
+    flex-direction: column; /* Apilar páginas verticalmente */
+    align-items: center;
+    scroll-behavior: smooth; /* Animación suave al saltar entre páginas */
+}
+
+/* Estilos para cada canvas (página) */
+.pdf-container canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 900px; /* límite razonable para pantallas grandes */
+    margin: 10px 0; /* separa páginas */
+}
+
+/* Ajustes solicitados: aumentar el tamaño del texto y mover el PDF hacia arriba */
+.container h1 {
+    /* Aumenta el tamaño del título aproximadamente el doble */
+    font-size: 3em;
+    margin-bottom: 8px; /* reducir espacio debajo del título para subir el PDF */
+}
+
+/* Botones más grandes, en MAYÚSCULAS y en negrita */
+.controls button {
+    font-size: 1.6em; /* tamaño mayor */
+    font-weight: 700; /* negrita */
+    text-transform: uppercase; /* MAYÚSCULAS */
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+/* Ajuste final para mover el bloque del PDF un poco hacia arriba */
+.pdf-container {
+    margin-top: -6px;
+}
